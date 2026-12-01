@@ -49,6 +49,7 @@ BuildRequires: cmake(KF6DBusAddons)
 BuildRequires: cmake(KF6CoreAddons)
 BuildRequires: cmake(KF6Solid)
 BuildRequires: cmake(KF6KIO)
+BuildRequires: cmake(KF6Crash)
 BuildRequires: cmake(KF6NetworkManagerQt)
 BuildRequires: pkgconfig(systemd)
 BuildRequires: pkgconfig(libnm) >= 1.4.0
